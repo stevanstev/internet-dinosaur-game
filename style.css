@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f7f7f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'Courier New', Courier, monospace;
+  user-select: none;
+}
+
+#score-board {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #535353;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+#hi-label {
+  color: #aaa;
+  font-size: 14px;
+}
+
+#hi-score {
+  color: #aaa;
+}
+
+#score {
+  color: #535353;
+}
+
+#game-container {
+  position: relative;
+  width: 800px;
+  max-width: 95vw;
+}
+
+#game-canvas {
+  display: block;
+  width: 100%;
+  border-bottom: 2px solid #535353;
+  image-rendering: pixelated;
+}
+
+#overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(247, 247, 247, 0.85);
+  transition: opacity 0.2s;
+}
+
+#overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#message {
+  text-align: center;
+  color: #535353;
+}
+
+#dino-icon {
+  font-size: 64px;
+  margin-bottom: 8px;
+  animation: bounce 0.6s infinite alternate;
+}
+
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-10px); }
+}
+
+#title-text {
+  font-size: 28px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+#sub-text {
+  font-size: 14px;
+  color: #888;
+}
+
+#mobile-hint {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+kbd {
+  background: #e0e0e0;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+@media (min-width: 600px) {
+  #mobile-hint { display: none; }
+}
